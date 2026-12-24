@@ -2,7 +2,8 @@
 
 The website for **SubZero Robotics, FIRST Robotics Competition Team 5690** from Esko, Minnesota.
 
-- **Live site:** https://gogan999.github.io/subzero-web-site/
+- **Live site:** https://team5690.org/
+- **Repository:** https://github.com/SubZero-Robotics/subzero-web-site
 - **Built with:** [Astro](https://astro.build), a fast static-site generator. There's no server or database to maintain.
 - **Hosted on:** GitHub Pages (free). Every push to `main` rebuilds and publishes the site automatically.
 
@@ -129,7 +130,7 @@ You need [Node.js](https://nodejs.org) 22 or newer.
 
 ```bash
 npm install        # first time only
-npm run dev        # live preview at http://localhost:4321/subzero-web-site/
+npm run dev        # live preview at http://localhost:4321/
 npm run check      # check for mistakes (bad dates, missing fields, broken images, ...)
 npm run build      # build the final site into dist/
 npm run images     # remove location data from photos in src/assets and shrink large ones
@@ -147,13 +148,14 @@ The site deploys with GitHub Actions (`.github/workflows/deploy.yml`) whenever `
 
 Pull requests are checked automatically (`.github/workflows/check.yml`), so you'll know a change builds before you merge it.
 
-### Using a custom domain (optional)
+### Web address
 
-If the team gets a domain like `subzerorobotics.org`:
+This site is the front page of the team's domain, https://team5690.org/. The address is set in two places that have to match:
 
-1. In `astro.config.mjs`, set `SITE = 'https://subzerorobotics.org'` and `BASE = '/'`.
-2. Create `public/CNAME` containing just `subzerorobotics.org`.
-3. In **Settings → Pages**, enter the custom domain, then point the domain's DNS at GitHub Pages ([instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
+- **Settings → Pages → Custom domain** in this repository: `team5690.org`
+- `astro.config.mjs`: `SITE = 'https://team5690.org'` and `BASE = '/'`
+
+GitHub lets only one repository use the domain. It used to belong to [`subzero-robotics.github.io`](https://github.com/SubZero-Robotics/subzero-robotics.github.io), the team's old page. If GitHub says the domain is already taken, remove it from **Settings → Pages** there first.
 
 ---
 

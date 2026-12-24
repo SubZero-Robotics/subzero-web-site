@@ -6,15 +6,13 @@ import sitemap from '@astrojs/sitemap';
 // ---------------------------------------------------------------------------
 // Where the site is hosted.
 //
-// GitHub Pages (default): https://gogan999.github.io/subzero-web-site/
-//   SITE = 'https://gogan999.github.io', BASE = '/subzero-web-site'
+// Live site: https://team5690.org/
 //
-// Custom domain (e.g. https://subzerorobotics.org):
-//   SITE = 'https://subzerorobotics.org', BASE = '/'
-//   and add a file public/CNAME containing just: subzerorobotics.org
+// The domain is set in this repository's Settings -> Pages. See "Web address"
+// in README.md before changing either value.
 // ---------------------------------------------------------------------------
-const SITE = 'https://gogan999.github.io';
-const BASE = '/subzero-web-site';
+const SITE = 'https://team5690.org';
+const BASE = '/';
 
 /**
  * Lets Markdown posts link to pages like "/gallery/" without knowing the

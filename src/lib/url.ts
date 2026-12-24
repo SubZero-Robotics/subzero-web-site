@@ -1,4 +1,4 @@
-// The site is served from a sub-path on GitHub Pages (e.g. /subzero-web-site/).
+// Builds links that work whether the site is at the top of a domain or in a sub-path.
 // Always build internal links with withBase('/about/') so they work anywhere.
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
