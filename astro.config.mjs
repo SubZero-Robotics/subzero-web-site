@@ -6,14 +6,15 @@ import sitemap from '@astrojs/sitemap';
 // ---------------------------------------------------------------------------
 // Where the site is hosted.
 //
-// GitHub Pages (default): https://gogan999.github.io/subzero-web-site/
-//   SITE = 'https://gogan999.github.io', BASE = '/subzero-web-site'
+// Live site: https://team5690.org/subzero-web-site/
 //
-// Custom domain (e.g. https://subzerorobotics.org):
-//   SITE = 'https://subzerorobotics.org', BASE = '/'
-//   and add a file public/CNAME containing just: subzerorobotics.org
+// The SubZero-Robotics account's GitHub Pages use the team5690.org domain, so
+// https://subzero-robotics.github.io/subzero-web-site/ redirects there.
+//
+// To move the site to the front page of the domain, see "Web address" in
+// README.md, then set BASE = '/'.
 // ---------------------------------------------------------------------------
-const SITE = 'https://gogan999.github.io';
+const SITE = 'https://team5690.org';
 const BASE = '/subzero-web-site';
 
 /**

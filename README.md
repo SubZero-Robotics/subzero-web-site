@@ -2,7 +2,8 @@
 
 The website for **SubZero Robotics, FIRST Robotics Competition Team 5690** from Esko, Minnesota.
 
-- **Live site:** https://gogan999.github.io/subzero-web-site/
+- **Live site:** https://team5690.org/subzero-web-site/
+- **Repository:** https://github.com/SubZero-Robotics/subzero-web-site
 - **Built with:** [Astro](https://astro.build), a fast static-site generator. There's no server or database to maintain.
 - **Hosted on:** GitHub Pages (free). Every push to `main` rebuilds and publishes the site automatically.
 
@@ -147,13 +148,15 @@ The site deploys with GitHub Actions (`.github/workflows/deploy.yml`) whenever `
 
 Pull requests are checked automatically (`.github/workflows/check.yml`), so you'll know a change builds before you merge it.
 
-### Using a custom domain (optional)
+### Web address
 
-If the team gets a domain like `subzerorobotics.org`:
+The SubZero-Robotics account's GitHub Pages use the team's domain, `team5690.org`. That domain is set on the [`subzero-robotics.github.io`](https://github.com/SubZero-Robotics/subzero-robotics.github.io) repository, which is the page at https://team5690.org/. This site is published under it at `/subzero-web-site/`, and https://subzero-robotics.github.io/subzero-web-site/ redirects there.
 
-1. In `astro.config.mjs`, set `SITE = 'https://subzerorobotics.org'` and `BASE = '/'`.
-2. Create `public/CNAME` containing just `subzerorobotics.org`.
-3. In **Settings → Pages**, enter the custom domain, then point the domain's DNS at GitHub Pages ([instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
+To make this site the front page of `team5690.org` instead:
+
+1. In the `subzero-robotics.github.io` repository, go to **Settings → Pages** and remove the custom domain. This takes the old page off the domain.
+2. In this repository, go to **Settings → Pages** and enter `team5690.org` as the custom domain.
+3. In `astro.config.mjs`, set `BASE = '/'`.
 
 ---
 
