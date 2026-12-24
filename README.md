@@ -2,7 +2,7 @@
 
 The website for **SubZero Robotics, FIRST Robotics Competition Team 5690** from Esko, Minnesota.
 
-- **Live site:** https://team5690.org/subzero-web-site/
+- **Live site:** https://team5690.org/
 - **Repository:** https://github.com/SubZero-Robotics/subzero-web-site
 - **Built with:** [Astro](https://astro.build), a fast static-site generator. There's no server or database to maintain.
 - **Hosted on:** GitHub Pages (free). Every push to `main` rebuilds and publishes the site automatically.
@@ -130,7 +130,7 @@ You need [Node.js](https://nodejs.org) 22 or newer.
 
 ```bash
 npm install        # first time only
-npm run dev        # live preview at http://localhost:4321/subzero-web-site/
+npm run dev        # live preview at http://localhost:4321/
 npm run check      # check for mistakes (bad dates, missing fields, broken images, ...)
 npm run build      # build the final site into dist/
 npm run images     # remove location data from photos in src/assets and shrink large ones
@@ -150,13 +150,12 @@ Pull requests are checked automatically (`.github/workflows/check.yml`), so you'
 
 ### Web address
 
-The SubZero-Robotics account's GitHub Pages use the team's domain, `team5690.org`. That domain is set on the [`subzero-robotics.github.io`](https://github.com/SubZero-Robotics/subzero-robotics.github.io) repository, which is the page at https://team5690.org/. This site is published under it at `/subzero-web-site/`, and https://subzero-robotics.github.io/subzero-web-site/ redirects there.
+This site is the front page of the team's domain, https://team5690.org/. The address is set in two places that have to match:
 
-To make this site the front page of `team5690.org` instead:
+- **Settings → Pages → Custom domain** in this repository: `team5690.org`
+- `astro.config.mjs`: `SITE = 'https://team5690.org'` and `BASE = '/'`
 
-1. In the `subzero-robotics.github.io` repository, go to **Settings → Pages** and remove the custom domain. This takes the old page off the domain.
-2. In this repository, go to **Settings → Pages** and enter `team5690.org` as the custom domain.
-3. In `astro.config.mjs`, set `BASE = '/'`.
+GitHub lets only one repository use the domain. It used to belong to [`subzero-robotics.github.io`](https://github.com/SubZero-Robotics/subzero-robotics.github.io), the team's old page. If GitHub says the domain is already taken, remove it from **Settings → Pages** there first.
 
 ---
 

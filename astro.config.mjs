@@ -6,16 +6,13 @@ import sitemap from '@astrojs/sitemap';
 // ---------------------------------------------------------------------------
 // Where the site is hosted.
 //
-// Live site: https://team5690.org/subzero-web-site/
+// Live site: https://team5690.org/
 //
-// The SubZero-Robotics account's GitHub Pages use the team5690.org domain, so
-// https://subzero-robotics.github.io/subzero-web-site/ redirects there.
-//
-// To move the site to the front page of the domain, see "Web address" in
-// README.md, then set BASE = '/'.
+// The domain is set in this repository's Settings -> Pages. See "Web address"
+// in README.md before changing either value.
 // ---------------------------------------------------------------------------
 const SITE = 'https://team5690.org';
-const BASE = '/subzero-web-site';
+const BASE = '/';
 
 /**
  * Lets Markdown posts link to pages like "/gallery/" without knowing the
